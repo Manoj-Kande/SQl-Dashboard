@@ -1,0 +1,61 @@
+export interface Top50Problem {
+  id: string;
+  title: string;
+  difficulty: "Easy" | "Medium" | "Hard";
+  tag: string;
+  stage: number;
+  url: string;
+}
+
+export const TOP50: Top50Problem[] = [
+  { id: "175", title: "Combine Two Tables", difficulty: "Easy", tag: "JOIN", stage: 4, url: "https://leetcode.com/problems/combine-two-tables/" },
+  { id: "176", title: "Second Highest Salary", difficulty: "Medium", tag: "Subquery", stage: 5, url: "https://leetcode.com/problems/second-highest-salary/" },
+  { id: "177", title: "Nth Highest Salary", difficulty: "Medium", tag: "Window", stage: 7, url: "https://leetcode.com/problems/nth-highest-salary/" },
+  { id: "178", title: "Rank Scores", difficulty: "Medium", tag: "Window", stage: 7, url: "https://leetcode.com/problems/rank-scores/" },
+  { id: "180", title: "Consecutive Numbers", difficulty: "Medium", tag: "Self-JOIN", stage: 8, url: "https://leetcode.com/problems/consecutive-numbers/" },
+  { id: "181", title: "Employees Earning More Than Managers", difficulty: "Easy", tag: "Self-JOIN", stage: 4, url: "https://leetcode.com/problems/employees-earning-more-than-their-managers/" },
+  { id: "182", title: "Duplicate Emails", difficulty: "Easy", tag: "GROUP BY", stage: 3, url: "https://leetcode.com/problems/duplicate-emails/" },
+  { id: "183", title: "Customers Who Never Order", difficulty: "Easy", tag: "Anti-JOIN", stage: 4, url: "https://leetcode.com/problems/customers-who-never-order/" },
+  { id: "184", title: "Department Highest Salary", difficulty: "Medium", tag: "Window", stage: 7, url: "https://leetcode.com/problems/department-highest-salary/" },
+  { id: "185", title: "Department Top 3 Salaries", difficulty: "Hard", tag: "Window", stage: 7, url: "https://leetcode.com/problems/department-top-three-salaries/" },
+  { id: "196", title: "Delete Duplicate Emails", difficulty: "Easy", tag: "DML", stage: 2, url: "https://leetcode.com/problems/delete-duplicate-emails/" },
+  { id: "197", title: "Rising Temperature", difficulty: "Easy", tag: "Self-JOIN", stage: 4, url: "https://leetcode.com/problems/rising-temperature/" },
+  { id: "262", title: "Trips and Users", difficulty: "Hard", tag: "CTE+Filter", stage: 8, url: "https://leetcode.com/problems/trips-and-users/" },
+  { id: "511", title: "Game Play Analysis I", difficulty: "Easy", tag: "GROUP BY", stage: 3, url: "https://leetcode.com/problems/game-play-analysis-i/" },
+  { id: "550", title: "Game Play Analysis IV", difficulty: "Medium", tag: "Window", stage: 4, url: "https://leetcode.com/problems/game-play-analysis-iv/" },
+  { id: "569", title: "Median Employee Salary", difficulty: "Hard", tag: "Window", stage: 9, url: "https://leetcode.com/problems/median-employee-salary/" },
+  { id: "570", title: "Managers with at Least 5 Reports", difficulty: "Medium", tag: "GROUP BY", stage: 4, url: "https://leetcode.com/problems/managers-with-at-least-5-direct-reports/" },
+  { id: "577", title: "Employee Bonus", difficulty: "Easy", tag: "LEFT JOIN", stage: 5, url: "https://leetcode.com/problems/employee-bonus/" },
+  { id: "578", title: "Get Highest Answer Rate Question", difficulty: "Medium", tag: "CASE WHEN", stage: 1, url: "https://leetcode.com/problems/get-highest-answer-rate-question/" },
+  { id: "579", title: "Find Cumulative Salary", difficulty: "Hard", tag: "Window", stage: 9, url: "https://leetcode.com/problems/find-cumulative-salary-of-an-employee/" },
+  { id: "580", title: "Count Student Number in Departments", difficulty: "Medium", tag: "LEFT JOIN", stage: 4, url: "https://leetcode.com/problems/count-student-number-in-departments/" },
+  { id: "584", title: "Find Customer Referee", difficulty: "Easy", tag: "NULL handling", stage: 1, url: "https://leetcode.com/problems/find-customer-referee/" },
+  { id: "585", title: "Investments in 2016", difficulty: "Medium", tag: "CTE", stage: 6, url: "https://leetcode.com/problems/investments-in-2016/" },
+  { id: "595", title: "Big Countries", difficulty: "Easy", tag: "WHERE", stage: 1, url: "https://leetcode.com/problems/big-countries/" },
+  { id: "596", title: "Classes More Than 5 Students", difficulty: "Easy", tag: "HAVING", stage: 2, url: "https://leetcode.com/problems/classes-more-than-5-students/" },
+  { id: "601", title: "Human Traffic of Stadium", difficulty: "Hard", tag: "Window", stage: 9, url: "https://leetcode.com/problems/human-traffic-of-stadium/" },
+  { id: "602", title: "Friend Requests II: Who Has Most Friends", difficulty: "Medium", tag: "UNION", stage: 6, url: "https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/" },
+  { id: "607", title: "Sales Person", difficulty: "Easy", tag: "Anti-JOIN", stage: 4, url: "https://leetcode.com/problems/sales-person/" },
+  { id: "608", title: "Tree Node", difficulty: "Medium", tag: "CASE WHEN", stage: 6, url: "https://leetcode.com/problems/tree-node/" },
+  { id: "610", title: "Triangle Judgement", difficulty: "Easy", tag: "CASE WHEN", stage: 1, url: "https://leetcode.com/problems/triangle-judgement/" },
+  { id: "614", title: "Second Degree Follower", difficulty: "Medium", tag: "Self-JOIN", stage: 4, url: "https://leetcode.com/problems/second-degree-follower/" },
+  { id: "615", title: "Average Salary Depts vs Company", difficulty: "Hard", tag: "Window", stage: 8, url: "https://leetcode.com/problems/average-salary-departments-vs-company/" },
+  { id: "618", title: "Students Report By Geography", difficulty: "Hard", tag: "PIVOT", stage: 9, url: "https://leetcode.com/problems/students-report-by-geography/" },
+  { id: "619", title: "Biggest Single Number", difficulty: "Easy", tag: "Subquery", stage: 5, url: "https://leetcode.com/problems/biggest-single-number/" },
+  { id: "626", title: "Exchange Seats", difficulty: "Medium", tag: "CASE WHEN", stage: 5, url: "https://leetcode.com/problems/exchange-seats/" },
+  { id: "1068", title: "Product Sales Analysis I", difficulty: "Easy", tag: "JOIN", stage: 4, url: "https://leetcode.com/problems/product-sales-analysis-i/" },
+  { id: "1075", title: "Project Employees I", difficulty: "Easy", tag: "JOIN+AVG", stage: 3, url: "https://leetcode.com/problems/project-employees-i/" },
+  { id: "1141", title: "User Activity Past 30 Days", difficulty: "Easy", tag: "DATE", stage: 3, url: "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/" },
+  { id: "1179", title: "Reformat Department Table", difficulty: "Easy", tag: "PIVOT", stage: 9, url: "https://leetcode.com/problems/reformat-department-table/" },
+  { id: "1193", title: "Monthly Transactions I", difficulty: "Medium", tag: "CASE+GROUP", stage: 3, url: "https://leetcode.com/problems/monthly-transactions-i/" },
+  { id: "1280", title: "Students and Examinations", difficulty: "Easy", tag: "CROSS JOIN", stage: 4, url: "https://leetcode.com/problems/students-and-examinations/" },
+  { id: "1321", title: "Restaurant Growth", difficulty: "Medium", tag: "Window", stage: 4, url: "https://leetcode.com/problems/restaurant-growth/" },
+  { id: "1378", title: "Replace Employee ID", difficulty: "Easy", tag: "LEFT JOIN", stage: 4, url: "https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/" },
+  { id: "1454", title: "Active Users", difficulty: "Medium", tag: "Window", stage: 8, url: "https://leetcode.com/problems/active-users/" },
+  { id: "1484", title: "Group Sold Products By Date", difficulty: "Easy", tag: "GROUP_CONCAT", stage: 3, url: "https://leetcode.com/problems/group-sold-products-by-the-date/" },
+  { id: "1527", title: "Patients With a Condition", difficulty: "Easy", tag: "LIKE", stage: 1, url: "https://leetcode.com/problems/patients-with-a-condition/" },
+  { id: "1581", title: "Customer Who Visited but No Transaction", difficulty: "Easy", tag: "Anti-JOIN", stage: 4, url: "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/" },
+  { id: "1633", title: "Percentage of Users Attended Contest", difficulty: "Easy", tag: "Subquery", stage: 3, url: "https://leetcode.com/problems/percentage-of-users-attended-a-contest/" },
+  { id: "1667", title: "Fix Names in a Table", difficulty: "Easy", tag: "String Fn", stage: 1, url: "https://leetcode.com/problems/fix-names-in-a-table/" },
+  { id: "1757", title: "Recyclable and Low Fat Products", difficulty: "Easy", tag: "WHERE", stage: 1, url: "https://leetcode.com/problems/recyclable-and-low-fat-products/" },
+];
